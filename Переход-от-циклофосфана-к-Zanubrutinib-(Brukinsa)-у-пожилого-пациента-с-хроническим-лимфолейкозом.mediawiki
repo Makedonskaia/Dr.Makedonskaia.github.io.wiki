@@ -1,0 +1,843 @@
+<!-- wp:paragraph -->
+<p>&nbsp;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Хронический лимфолейкоз (ХЛЛ) — наиболее распространённый тип лейкоза у пожилых пациентов. Современные подходы к терапии ХЛЛ включают таргетные препараты, в частности ингибиторы тирозинкиназы Брутона (BTK). Несмотря на это, в клинической практике всё ещё применяются устаревшие схемы лечения, такие как монотерапия циклофосфаном.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Клинический случай</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>Пациент:</strong> 85 лет<br /><strong>Диагноз:</strong> ХЛЛ, стадия Rai III–IV<br /><strong>Сопутствующие заболевания:</strong> анемия, тромбоцитопения, остеоартроз, спленомегалия</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Предыдущее лечение:</strong> циклофосфан, последний приём — четыре дня назад.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Обоснование перехода</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Zanubrutinib — высокоэффективный BTK-ингибитор второго поколения, обладающий высокой селективностью и низким риском побочных эффектов. Подходит для пациентов с мутациями TP53 и делецией 17p. Применяется в монотерапии, что особенно важно при наличии сопутствующих заболеваний.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Оценка сроков перехода</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>С момента последнего приёма циклофосфана прошло 4 дня. Учитывая короткий период полувыведения и отсутствие выраженной токсичности, Zanubrutinib может быть назначен на 5-й день.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Полный список обязательных обследований перед началом терапии Zanubrutinib (Brukinsa)</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>Перед началом таргетной терапии Zanubrutinib (Brukinsa) у пациента с хроническим лимфолейкозом (ХЛЛ), особенно при переходе с цитотоксической химиотерапии (например, циклофосфана), необходимо провести <strong>комплексную клинико-лабораторную оценку состояния пациента</strong>. Это особенно важно у пожилых пациентов с сопутствующими заболеваниями, чтобы минимизировать риски токсичности, правильно скорректировать дозировку и обеспечить безопасность терапии.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>I. Гематологические исследования</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Общий анализ крови с лейкоцитарной формулой</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Гемоглобин</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Лейкоциты (абсолютное число лимфоцитов и нейтрофилов)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Тромбоциты</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Гематокрит</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>СОЭ</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Мазок периферической крови</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Морфология клеток</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Оценка наличия атипичных лимфоцитов или бластов</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Иммунofenотипирование (проточная цитометрия)</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Подтверждение ХЛЛ</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>CD5+, CD19+, CD23+, слабая экспрессия клональных иммуноглобулинов</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>II. Биохимические исследования</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Функция печени:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>АЛТ, АСТ</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Щелочная фосфатаза</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Гамма-ГТ</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Общий и прямой билирубин</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Альбумин</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Функция почек:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Креатинин</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Мочевина</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Расчёт скорости клубочковой фильтрации (СКФ)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Обмен веществ:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Глюкоза</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Натрий, калий, кальций, магний</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>ЛДГ (лактатдегидрогеназа)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Мочевая кислота</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Коагулограмма:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Протромбиновое время (ПВ)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>МНО</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>АЧТВ</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Фибриноген</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>D-димеры (по показаниям)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>III. Цитогенетические и молекулярные исследования</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>FISH-анализ (флюоресцентная гибридизация in situ)</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>del(13q)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>trisomy 12</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>del(11q)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>del(17p)</strong> — критически важно</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>TP53 мутация</strong> — по показаниям (если доступна)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Статус IGHV-мутации</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Немутированный IGHV — фактор высокого риска</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>NGS (секвенирование нового поколения)</strong> — при наличии доступа:</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>NOTCH1, SF3B1, BIRC3, TP53 и др.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>IV. Инструментальные обследования</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>ЭКГ</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Базовая оценка ритма, наличие аритмий, проводимости</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Обязательно при анамнезе сердечно-сосудистых заболеваний</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>ЭхоКГ</strong> (по показаниям)</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>При признаках СН, АГ, ишемической болезни сердца</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>УЗИ органов брюшной полости</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Оценка спленомегалии, гепатомегалии</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Исключение обструкции желчных путей или изменений печени</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>КТ/МРТ (по показаниям)</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>При подозрении на экстранодальные поражения, компрессию спинного мозга, крупных лимфоузлов</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>V. Инфекционный и иммунный статус</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>HBsAg, Anti-HBs, Anti-HBc, HCV, ВИЧ, сифилис</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Обязательно перед началом иммуносупрессивной терапии</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>IgG/IgM к CMV и EBV</strong> — при подозрении на реактивацию</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Иммуноглобулины (IgG, IgA, IgM)</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Оценка иммунодефицита</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>ПЦР крови на вирусы (по показаниям)</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>CMV, EBV, BK, JCV и др.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>VI. Общеклинические обследования</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Общий анализ мочи</strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Флюорография / КТ органов грудной клетки</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Исключение активного туберкулёза или пневмонии</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Осмотр стоматолога</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Исключение очагов хронической инфекции перед стартом терапии</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Гинекологический осмотр/ПАП-тест у женщин</strong> (по возрасту)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Оценка когнитивного и функционального статуса</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Шкала CIRS-G (Cumulative Illness Rating Scale for Geriatrics)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Шкала ECOG</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>VII. Оценка лекарственных взаимодействий и сопутствующей терапии</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Анализ текущих препаратов:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>НПВС, антикоагулянты, антиагреганты, ингибиторы/индукторы CYP3A</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Приём фитопрепаратов и биодобавок</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Исключить зверобой и препараты, влияющие на CYP3A</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Коррекция антигипертензивной и антиаритмической терапии</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>По согласованию с кардиологом</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong>VIII. Документирование и информированное согласие</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Информированное согласие на таргетную терапию</strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Письменные инструкции для пациента:</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Режим приёма Zanubrutinib</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Симптомы, при которых необходимо срочно обратиться за медицинской помощью</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Контактные телефоны лечащего врача</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator --><hr class="wp-block-separator has-alpha-channel-opacity" /><!-- /wp:separator -->
+
+<!-- wp:heading {"level":5} -->
+<h5 class="wp-block-heading">Перед началом таргетной терапии Zanubrutinib, особенно у пожилых пациентов с ХЛЛ, необходимо провести комплексное дообследование, охватывающее гематологический статус, функции жизненно важных органов, молекулярный профиль заболевания и оценку риска осложнений. Такой подход позволяет безопасно и эффективно начать лечение, исключив возможные риски и осложнения, связанные как с самим заболеванием, так и с терапией.</h5>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Этот протокол обследования рекомендован к применению в онкогематологических центрах, работающих в соответствии с международными стандартами NCCN, ESMO и ASH.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Рекомендации по терапии Zanubrutinib</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Доза:</strong> 160 мг дважды в сутки</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Форма приёма:</strong> перорально, капсулы глотать целиком</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Коррекция дозы при печёночной недостаточности:</strong> 80 мг дважды в сутки</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Мониторинг</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>ОАК 1 раз в неделю в течение первых 4 недель</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Контроль печёночных ферментов и функции почек 1 раз в месяц</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>ЭКГ при наличии симптомов аритмии</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Лекарственные взаимодействия</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Тип взаимодействия. Коррекция дозы Zanubrutinib. Сильные ингибиторы CYP3A 80 мг 1 раз в сутки. Умеренные ингибиторы CYP3A 80 мг 2 раза в сутки. Сильные индукторы CYP3A Избегать совместного применения.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Алгоритм лабораторного и клинического мониторинга при лечении Zanubrutinib (Brukinsa) у пациентов с хроническим лимфолейкозом</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Современные рекомендации по лечению хронического лимфолейкоза (ХЛЛ), в том числе у пожилых пациентов, предполагают использование высокоселективных ингибиторов тирозинкиназы Брутона (BTK), таких как Zanubrutinib. Несмотря на высокую эффективность и более благоприятный профиль безопасности по сравнению с ингибиторами первого поколения, длительная терапия BTK-ингибиторами требует тщательного лабораторного и клинического контроля.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Цель данной публикации — представить структурированный регламент мониторинга терапии Zanubrutinib, включая график лабораторных исследований, методы оценки побочных эффектов, а также перечень клинических симптомов, при которых пациент должен немедленно обратиться к лечащему врачу.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">1. Общие принципы мониторинга терапии Zanubrutinib</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Терапия Zanubrutinib может продолжаться неопределённо долго — до момента прогрессирования заболевания или развития неприемлемой токсичности. Поэтому контроль побочных реакций, параметров крови, функции печени и почек должен быть систематическим, регулярным и адаптированным под индивидуальные особенности пациента.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2. Регламент лабораторных исследований</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">2.1. Общий анализ крови (ОАК)</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Перед началом терапии:</strong> базовая оценка: гемоглобин, тромбоциты, лейкоциты, формула, абсолютное число нейтрофилов.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Во время лечения:</strong><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>1 раз в неделю — в течение первых 4 недель;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>1 раз в 2 недели — с 5 по 12 неделю;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Затем — 1 раз в месяц (при стабильных показателях);</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Дополнительно — при клинических признаках инфекции, кровотечения или ухудшения самочувствия.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">2.2. Биохимический анализ крови</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Перед началом:</strong> АЛТ, АСТ, билирубин, щелочная фосфатаза, креатинин, мочевина, глюкоза, электролиты (Na, K, Ca).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Во время терапии:</strong><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>1 раз в 2 недели — первые 2 месяца;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Затем ежемесячно;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Дополнительно — при появлении симптомов гепатотоксичности, судорог, слабости, изменения сознания.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">2.3. ЭКГ и кардиомониторинг</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Перед началом лечения и при наличии факторов риска (артериальная гипертензия, ИБС, аритмии в анамнезе);</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>При появлении жалоб на сердцебиение, перебои в сердце, одышку, отёки — немедленно;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Рекомендуется контроль ЭКГ через 1 месяц от начала лечения, затем — по показаниям.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">2.4. Исследование коагулограммы</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Перед началом терапии;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>При снижении тромбоцитов или признаках кровоточивости;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Перед инвазивными вмешательствами (включая стоматологические процедуры).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">2.5. Оценка функции печени при нарушениях</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>При тяжёлой печёночной недостаточности (Child-Pugh C) дозировка Zanubrutinib должна быть снижена. Контроль ферментов — 1 раз в 2 недели в течение первых 2 месяцев, далее ежемесячно.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">3. Перечень побочных эффектов Zanubrutinib, требующих немедленного обращения к врачу</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Несмотря на хороший профиль безопасности, Zanubrutinib может вызывать тяжёлые побочные эффекты, особенно при длительном применении. Ниже приведён перечень симптомов и состояний, при которых пациенту необходимо незамедлительно обратиться к врачу или вызвать скорую помощь.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">3.1. Кардиотоксичность</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Сердцебиение, перебои в сердце;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Одышка в покое или при минимальной нагрузке;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Отёки нижних конечностей, внезапное увеличение массы тела;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Обмороки, головокружение.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">3.2. Гематологическая токсичность</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Сильная слабость, бледность, головокружение (признаки анемии);</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Кровоточивость: кровотечения из носа, дёсен, гематомы без травм, кровь в моче или стуле;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Повышенная склонность к образованию синяков;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Температура выше 38°C — подозрение на нейтропеническую инфекцию.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">3.3. Инфекционные осложнения</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Лихорадка, озноб, потливость;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Кашель, затруднённое дыхание, боль в груди;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Жжение при мочеиспускании, частое мочеиспускание, боли в пояснице;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Изменение сознания, судороги.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">3.4. Неврологические симптомы</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Внезапное онемение или слабость в конечностях;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Нарушение речи, зрения, координации;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Судороги;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Спутанность сознания.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">3.5. Аллергические реакции</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Сыпь, зуд, отёк лица или языка;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Затруднённое дыхание;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Анафилактоидные реакции — немедленный вызов скорой помощи.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">4. Дополнительные рекомендации</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Пациенту рекомендуется вести дневник самонаблюдения с фиксацией температуры, новых симптомов, приёма препарата и самочувствия;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Контакт с врачом должен быть доступен ежедневно, включая выходные дни;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>При необходимости госпитализации — обязательно сообщить врачу о текущей терапии Zanubrutinib;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Пациентам следует избегать приёма препаратов, влияющих на агрегацию тромбоцитов, без согласования с врачом (НПВС, антикоагулянты);</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Перед любой операцией или инвазивной процедурой — отмена Zanubrutinib за 3–7 дней, по согласованию с врачом.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Заключение</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Терапия Zanubrutinib у пациентов с ХЛЛ требует тщательного и регулярного контроля со стороны врача-гематолога. Своевременное выявление побочных эффектов, адаптация дозировки и мультидисциплинарный подход позволяют существенно повысить безопасность и эффективность лечения. Учитывая возрастную категорию большинства пациентов с ХЛЛ, полная интеграция алгоритмов мониторинга в повседневную практику является обязательной.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Учитывая возраст пациента, наличие коморбидности и устаревшую схему лечения, переход на Zanubrutinib является клинически обоснованным и соответствует актуальным международным гайдлайнам. Терапия может быть начата на 5-й день после последнего приёма циклофосфана. Препарат характеризуется высокой эффективностью и хорошей переносимостью у пожилых пациентов с ХЛЛ, включая тех, у кого имеются мутации высокого риска.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>&nbsp;</p>
+<!-- /wp:paragraph -->
